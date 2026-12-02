@@ -1,5 +1,9 @@
 # Nonogram Solver — make.fun entry
 
+[![make.fun](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/c/nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/stfu-onad/nonogram-solver-01-run-20261202/rank.svg)](https://make.fun/c/nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/stfu-onad/nonogram-solver-01-run-20261202/reward.svg)](https://make.fun/c/nonogram-solver-01-run-20261202)
+
 A from-scratch nonogram solver in a single `main.ts` (Node 22, erasable
 TypeScript, no dependencies, no network). It reads `/input/<id>/puzzle.txt`
 and writes `/output/<id>/solution.txt` for all 10 instances in one run.
